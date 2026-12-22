@@ -1,0 +1,47 @@
+[
+  {
+    "jobId": "50921564",
+    "title": "software developer",
+    "employer": "T-Soft Consulting Inc",
+    "location": "Etobicoke (ON)",
+    "salaryMin": 49,
+    "salaryMax": null,
+    "salaryUnit": "hourly",
+    "postingDate": "December 14, 2026",
+    "remote": "On site",
+    "directApply": true,
+    "source": "Job Bank",
+    "jobUrl": "https://www.jobbank.gc.ca/jobsearch/jobposting/50921564",
+    "keyword": "software developer"
+  },
+  {
+    "jobId": "50973805",
+    "title": "nurse",
+    "employer": "HealthOPM",
+    "location": "Toronto (ON)",
+    "salaryMin": 70,
+    "salaryMax": null,
+    "salaryUnit": "hourly",
+    "postingDate": "December 13, 2026",
+    "remote": null,
+    "directApply": false,
+    "source": "Talent.com",
+    "jobUrl": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973805",
+    "keyword": "nurse"
+  },
+  {
+    "jobId": "50960426",
+    "title": "software developer",
+    "employer": "Nonrel Technologies Ltd.",
+    "location": "Vancouver (BC)",
+    "salaryMin": 52.5,
+    "salaryMax": null,
+    "salaryUnit": "hourly",
+    "postingDate": "December 18, 2026",
+    "remote": "On site",
+    "directApply": true,
+    "source": "Job Bank",
+    "jobUrl": "https://www.jobbank.gc.ca/jobsearch/jobposting/50960426",
+    "keyword": "software developer"
+  }
+]
